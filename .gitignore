@@ -1,0 +1,44 @@
+# Ignore python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environment & installed dependencies
+env/
+venv/
+Lib/
+Scripts/
+*.dist-info/
+torch/
+torchvision/
+sympy*/
+numpy*/
+tqdm*/
+click_plugins*/
+urllib3*/
+xyzservices*/
+torch/
+cv2/
+six.py
+socks.py
+sockshandler.py
+typing_extensions.py
+isympy.py
+click_plugins.py
+
+
+*.dll
+*.pyd
+
+# Ignore model files & checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Ignore image datasets and large files
+*.tiff
+*.tif
+*.jpg
+*.png
+*.zip
+*.pdf

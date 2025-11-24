@@ -1,0 +1,18 @@
+# Core Data & Math
+numpy
+matplotlib
+opencv-python-headless
+
+# Geospatial Libraries
+geopandas
+rasterio
+shapely
+pyproj
+
+# AI & Segmentation Models
+segment-geospatial
+segment-anything
+
+# Optional (If you use HuggingFace features later)
+datasets
+transformers
